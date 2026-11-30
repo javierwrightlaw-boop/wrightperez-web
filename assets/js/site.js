@@ -91,11 +91,11 @@
         : 'Los seis puntos están resueltos. Nada de esto queda para la audiencia de competencia.';
     } else if (open === 1) {
       msg = en
-        ? 'One of the six points is still open — that is where the jurisdiction hearing will go.'
+        ? 'One of the six points is still open: that is where the jurisdiction hearing will go.'
         : 'Queda un punto abierto de los seis: hacia ahí irá la audiencia de competencia.';
     } else {
       msg = en
-        ? open + ' of the six points are still open — that is where the jurisdiction hearing will go.'
+        ? open + ' of the six points are still open: that is where the jurisdiction hearing will go.'
         : 'Quedan ' + open + ' de los seis puntos abiertos: hacia ahí irá la audiencia de competencia.';
     }
     verdict.textContent = msg;

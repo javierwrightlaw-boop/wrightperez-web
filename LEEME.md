@@ -28,6 +28,15 @@ Sitio estático (HTML, CSS y JavaScript sin dependencias). Se sube tal cual a cu
 11. **Ecuador.** Aviso de privacidad según la LOPDP, aviso de que la información no es asesoría legal y de que una consulta no crea relación abogado–cliente, y la cita de Couture con su fuente (*Los mandamientos del abogado*, 1949).
 12. **Rendimiento.** Fuentes alojadas en el sitio (4 archivos) y sin librerías externas: el JavaScript pasa de unos 275 KB (React y el motor de la maqueta) a 7 KB, y la página se ve aunque el JavaScript falle.
 
+## Rediseño (Hallmark)
+
+- **Sistema:** colores y tipografías del manual de marca "Nocturne" en `assets/css/tokens.css`; reglas base en `assets/css/base.css`; el diseño de las páginas en `assets/css/site.css`, que empieza con el sello de Hallmark.
+- **Portada:** el titular y el texto aprobado arriba; la lista de las 17 áreas como índice visible al abrir la página; los seis socios con su foto; la cita de Couture sobre el azul de sección; el contacto con el formulario al cierre.
+- **Cabecera:** el monograma WP y el logotipo al centro, los enlaces a la izquierda y "Agendar consulta" (siempre en contorno) a la derecha.
+- **Pie:** columnas con todas las páginas del sitio y el aviso legal.
+- **Fotos:** los seis socios tienen retrato (640×800, WebP y JPG).
+- **Textos:** la copia aprobada no se reescribió. Solo cambió la forma: se quitaron las etiquetas sobre los títulos, las flechas de los enlaces y los puntos que unían datos; "Socios" pasó a ser el título de su sección y la frase aprobada quedó debajo, palabra por palabra; la banda de cifras se integró al texto (17 áreas en el título, los seis socios en la lista, español e inglés en el contacto).
+
 ## Para revisar antes de publicar
 
 - **Fotos de los socios:** solo está la de Tomás. Las otras cinco están en el sitio de Wix y no se pudieron descargar desde aquí; guardarlas en `assets/img/` (nombre del perfil, 640×800) y agregar `photo` en `people_data.py`.
