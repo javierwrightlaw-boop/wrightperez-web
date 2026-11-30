@@ -41,7 +41,6 @@ Sitio estático (HTML, CSS y JavaScript sin dependencias). Se sube tal cual a cu
 
 - **Fotos de los socios:** los seis tienen retrato, confirmados por Javier.
 - **Tomás Wright Pérez:** no se publicaron su teléfono, su correo personal ni sus referencias; tampoco el nombre de AW Trust.
-- **Javier Wright Pérez:** el perfil dice "Socio fundador" y la página de arbitraje dice "Socio". Definir cuál va.
 - **Página de arbitraje:** verificar los artículos citados. En particular: (a) que el Art. 5 LAM exija los seis puntos de la auditoría; (b) los Arts. 77 y 78 COGEP como base del cómputo en días hábiles; (c) el término para proponer la acción de nulidad del Art. 31 LAM; (d) la fecha de la reforma al Reglamento (02-abr-2025).
 - **"Respondemos el mismo día hábil":** confirmar que se puede cumplir.
 - **Aviso de privacidad:** es un borrador general. Revisarlo y ajustarlo.
