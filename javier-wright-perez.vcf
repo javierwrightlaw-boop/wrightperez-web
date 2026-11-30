@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Wright Pérez;Javier;;;
+FN:Javier Wright Pérez
+ORG:Wright Pérez Abogados
+TITLE:Socio
+EMAIL;TYPE=WORK:info@wrightperez.com
+TEL;TYPE=WORK,CELL:+593991210546
+URL:https://www.wrightperez.com/javier-wright-perez.html
+ADR;TYPE=WORK:;;;Guayaquil;Guayas;;Ecuador
+END:VCARD
