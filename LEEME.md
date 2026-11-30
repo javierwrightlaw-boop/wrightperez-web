@@ -7,7 +7,7 @@ Sitio estático (HTML, CSS y JavaScript sin dependencias). Se sube tal cual a cu
 - `index.html`: inicio (áreas, socios, cita, contacto)
 - `arbitraje.html`: guía del área de arbitraje con la auditoría de cláusula
 - `javier-wright-perez.html`: perfil del socio
-- `tomas-wright-perez.html`: perfil de Tomás Wright Pérez
+- Perfiles de los seis socios: `jorge-wright-ycaza.html`, `javier-wright-tanca.html`, `nuria-perez-puig-mir.html`, `tomas-wright-perez.html`, `rodolfo-perez-pimentel.html` (textos de la presentación aprobada; el de Tomás añade datos de su CV 2026)
 - `privacidad.html`: aviso de privacidad (LOPDP)
 - `javier-wright-perez.vcf`: vCard descargable
 - `robots.txt`, `sitemap.xml`, `favicon.svg`, `apple-touch-icon.png`
@@ -30,7 +30,8 @@ Sitio estático (HTML, CSS y JavaScript sin dependencias). Se sube tal cual a cu
 
 ## Para revisar antes de publicar
 
-- **Tomás Wright Pérez:** el perfil sale de su CV de 2026. No se publicaron su teléfono, su correo personal ni sus referencias; tampoco el nombre de AW Trust. Confirmar si debe mencionarse.
+- **Fotos de los socios:** solo está la de Tomás. Las otras cinco están en el sitio de Wix y no se pudieron descargar desde aquí; guardarlas en `assets/img/` (nombre del perfil, 640×800) y agregar `photo` en `people_data.py`.
+- **Tomás Wright Pérez:** no se publicaron su teléfono, su correo personal ni sus referencias; tampoco el nombre de AW Trust.
 - **Javier Wright Pérez:** el perfil dice "Socio fundador" y la página de arbitraje dice "Socio". Definir cuál va.
 - **Página de arbitraje:** verificar los artículos citados. En particular: (a) que el Art. 5 LAM exija los seis puntos de la auditoría; (b) los Arts. 77 y 78 COGEP como base del cómputo en días hábiles; (c) el término para proponer la acción de nulidad del Art. 31 LAM; (d) la fecha de la reforma al Reglamento (02-abr-2025).
 - **"Respondemos el mismo día hábil":** confirmar que se puede cumplir.

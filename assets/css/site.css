@@ -80,10 +80,12 @@ ul, ol.timeline { margin: 0; padding: 0; list-style: none; }
 /* — botones — */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 18px; border-radius: var(--radius); border: 1px solid transparent; font: 500 15px/1.2 var(--font-sans); cursor: pointer; text-decoration: none; color: var(--text); background: transparent; transition: background-color 120ms, color 120ms, border-color 120ms; }
 .btn:hover { text-decoration: none; }
-.btn-primary { color: #161826; background: var(--accent); border-color: var(--accent); }
-.btn-primary:hover { color: #161826; background: var(--accent-strong); border-color: var(--accent-strong); }
-.btn-outline { color: var(--accent); border-color: var(--accent); }
-.btn-outline:hover { color: var(--accent-strong); background: color-mix(in srgb, var(--accent) 12%, transparent); }
+/* Manual de marca: el botón principal va siempre en contorno, nunca relleno. */
+.btn-primary { color: var(--accent); border-color: var(--accent); }
+.btn-primary:hover { color: var(--accent-strong); border-color: var(--accent-strong); background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.btn-primary:active { background: color-mix(in srgb, var(--accent) 22%, transparent); }
+.btn-outline { color: var(--text); border-color: var(--line-soft); }
+.btn-outline:hover { color: var(--text); background: color-mix(in srgb, var(--text) 7%, transparent); }
 .btn-ghost { color: var(--accent); padding-inline: 10px; }
 .btn-ghost:hover { color: var(--accent-strong); background: color-mix(in srgb, var(--accent) 10%, transparent); }
 .btn-lang { min-height: 40px; min-width: 44px; padding: 6px 10px; font-size: 13px; letter-spacing: 0.08em; color: var(--text-soft); border-color: var(--line); }
@@ -125,7 +127,10 @@ ul, ol.timeline { margin: 0; padding: 0; list-style: none; }
 .areas .more { font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); white-space: nowrap; }
 
 /* — personas — */
-.people { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 36px 24px; margin-top: 36px; }
+.people { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 44px 28px; margin-top: 40px; }
+.people .portrait { aspect-ratio: 1 / 1; }
+.people .portrait img { object-position: center 15%; }
+@media (max-width: 860px) { .people { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 18px; } }
 .person { display: grid; gap: 12px; align-content: start; color: var(--text); }
 a.person:hover { color: var(--text); text-decoration: none; }
 a.person:hover .person-name { color: var(--accent-strong); }
