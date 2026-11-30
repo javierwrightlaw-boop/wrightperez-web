@@ -7,6 +7,7 @@ Sitio estático (HTML, CSS y JavaScript sin dependencias). Se sube tal cual a cu
 - `index.html`: inicio (áreas, socios, cita, contacto)
 - `arbitraje.html`: guía del área de arbitraje con la auditoría de cláusula
 - `javier-wright-perez.html`: perfil del socio
+- `tomas-wright-perez.html`: perfil de Tomás Wright Pérez
 - `privacidad.html`: aviso de privacidad (LOPDP)
 - `javier-wright-perez.vcf`: vCard descargable
 - `robots.txt`, `sitemap.xml`, `favicon.svg`, `apple-touch-icon.png`
@@ -29,7 +30,7 @@ Sitio estático (HTML, CSS y JavaScript sin dependencias). Se sube tal cual a cu
 
 ## Para revisar antes de publicar
 
-- **Tomás Wright Pérez:** confirmar su cargo. Puse "Abogado" en la sección Asociados.
+- **Tomás Wright Pérez:** el perfil sale de su CV de 2026. No se publicaron su teléfono, su correo personal ni sus referencias; tampoco el nombre de AW Trust. Confirmar si debe mencionarse.
 - **Javier Wright Pérez:** el perfil dice "Socio fundador" y la página de arbitraje dice "Socio". Definir cuál va.
 - **Página de arbitraje:** verificar los artículos citados. En particular: (a) que el Art. 5 LAM exija los seis puntos de la auditoría; (b) los Arts. 77 y 78 COGEP como base del cómputo en días hábiles; (c) el término para proponer la acción de nulidad del Art. 31 LAM; (d) la fecha de la reforma al Reglamento (02-abr-2025).
 - **"Respondemos el mismo día hábil":** confirmar que se puede cumplir.
