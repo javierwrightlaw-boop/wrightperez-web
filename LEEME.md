@@ -5,8 +5,7 @@ Sitio estático (HTML, CSS y JavaScript sin dependencias). Se sube tal cual a cu
 ## Archivos
 
 - `index.html`: inicio (áreas, socios, cita, contacto)
-- `guias.html`: índice de las 17 guías por área
-- Una página por área (`arbitraje.html`, `litigios.html`, `junta-general-accionistas.html`, `civil-comercial.html`, `patrimonio-familiar-fideicomisos.html`, `laboral-inquilinato.html`, `tributario.html`, `bancario-mercado-valores.html`, `seguros-transporte-maritimo.html`, `contratacion-publica.html`, `administrativo-municipal.html`, `aduanero-zonas-francas.html`, `ambiental-agrario.html`, `constitucional.html`, `propiedad-intelectual.html`, `responsabilidad-civil.html`, `derecho-canonico.html`), con el texto de la guía consolidada de diciembre de 2026
+- `arbitraje.html`: guía del área de arbitraje con la auditoría de cláusula
 - `javier-wright-perez.html`: perfil del socio
 - Perfiles de los seis socios: `jorge-wright-ycaza.html`, `javier-wright-tanca.html`, `nuria-perez-puig-mir.html`, `tomas-wright-perez.html`, `rodolfo-perez-pimentel.html` (textos de la presentación aprobada; el de Tomás añade datos de su CV 2026)
 - `privacidad.html`: aviso de privacidad (LOPDP)
@@ -38,19 +37,11 @@ Sitio estático (HTML, CSS y JavaScript sin dependencias). Se sube tal cual a cu
 - **Fotos:** los seis socios tienen retrato (640×800, WebP y JPG).
 - **Textos:** la copia aprobada no se reescribió. Solo cambió la forma: se quitaron las etiquetas sobre los títulos, las flechas de los enlaces y los puntos que unían datos; "Socios" pasó a ser el título de su sección y la frase aprobada quedó debajo, palabra por palabra; la banda de cifras se integró al texto (17 áreas en el título, los seis socios en la lista, español e inglés en el contacto).
 
-## Guías por área
-
-- **Fuente:** "Guia por areas - Wright Perez Abogados (consolidada).docx" (diciembre de 2026), con las normas verificadas en Lexis al 1 de diciembre de 2026. El texto jurídico se pasó tal cual; solo cambió el formato.
-- **Estructura de cada guía:** número y título, entrada, plazos en línea de tiempo con su norma, puntos a revisar, recuadro, invitación a consultar (WhatsApp y correo), abogados del área, marco normativo, aviso legal y navegación a la guía anterior y siguiente.
-- **Arbitraje:** la auditoría interactiva de cláusula se reemplazó por los seis puntos de la guía, para que todas las áreas tengan el mismo formato.
-- **Portada y perfiles:** las 17 áreas de la portada enlazan a su guía; en los perfiles, las áreas que tienen guía también.
-- **Al reformarse una norma:** actualizar el Word y regenerar las páginas; la fecha de revisión aparece en cada guía.
-
 ## Para revisar antes de publicar
 
 - **Fotos de los socios:** los seis tienen retrato, confirmados por Javier.
 - **Tomás Wright Pérez:** no se publicaron su teléfono, su correo personal ni sus referencias; tampoco el nombre de AW Trust.
-- **Guías:** todas las normas ecuatorianas citadas se verificaron en Lexis al 1 de diciembre de 2026. Quedan fuera de Lexis la Decisión 486 de la CAN y el Código de Derecho Canónico.
+- **Página de arbitraje:** verificar los artículos citados. En particular: (a) que el Art. 5 LAM exija los seis puntos de la auditoría; (b) los Arts. 77 y 78 COGEP como base del cómputo en días hábiles; (c) el término para proponer la acción de nulidad del Art. 31 LAM; (d) la fecha de la reforma al Reglamento (02-abr-2025).
 - **"Respondemos el mismo día hábil":** confirmar que se puede cumplir.
 - **Aviso de privacidad:** es un borrador general. Revisarlo y ajustarlo.
 - **Dirección física:** si hay oficina abierta al público, agregarla mejora el posicionamiento local (Google Business Profile).
