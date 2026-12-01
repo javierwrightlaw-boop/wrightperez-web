@@ -62,9 +62,11 @@ Sitio estático (HTML, CSS y JavaScript sin dependencias). Se sube tal cual a cu
   - Civil y comercial: Art. 1567 CC (mora por requerimiento judicial); Art. 1505 CC (condición resolutoria tácita); Art. 2415 CC (prescripción 5/10 años).
   - Patrimonio familiar y fideicomisos: Art. 997 CC (apertura de la sucesión); Art. 18 Ley Notarial (posesión efectiva notarial); Mitad legitimaria, cuarta de mejoras y cuarta de libre disposición (Código Civil, Libro III); Fracción exenta USD 78.527 (2026): confirmar que se aplica por cada heredero.
   - Laboral e inquilinato: Art. 30 Ley de Inquilinato (falta de pago de dos pensiones).
-  - Contratación pública: Arts. 95, 98, 102, 103 y 104 LOSNCP (tomados de la skill de constitucional-administrativo, no del texto de la ley; el Art. 103 tras la reforma de 2025 no está confirmado).
+  - Contratación pública: Arts. 94, 95, 98, 102 y 104 LOSNCP (tomados de la skill de constitucional-administrativo, no del texto de la ley).
   - Ambiental y agrario: Arts. 6, 17 y 124 LOTRTA (tomados de la skill de tierras rurales); Código Orgánico del Ambiente: se cita sin artículo.
   - Propiedad intelectual e industrial: Arts. 263, 360, 361, 365, 366, 378 y 547 COESCCI y Art. 146 Decisión 486 (tomados de la skill de propiedad intelectual).
   - Responsabilidad civil: Arts. 2214, 2229, 2231, 2232 y 2235 CC.
   - Derecho canónico: cc. 1630, 1672, 1676, 1679 y 1683-1687 CIC y Reglas de Mitis Iudex arts. 2-5; Divorcio notarial: requisitos (Ley Notarial).
 - **Abogados asignados** a cada área: deducidos de los perfiles. Confirmar en especial Tributario, Bancario, Aduanero y Ambiental (Javier Wright Tanca) y Seguros (Jorge A. Wright Ycaza).
+- Cada guía se centra en el procedimiento principal de su área (pedido de Javier, 01-dic-2026): juicio ordinario, junta general, juicio ejecutivo, sucesión, terminación laboral, impugnación tributaria, oferta pública, cobro de seguro, terminación unilateral de contrato público, impugnación administrativa, importación y control posterior, regularización de predio rural, acción de protección, registro de marca, demanda por daños y nulidad canónica.
+- Perfiles: se reescribió el texto de presentación de los seis socios con los mismos datos de su trayectoria, sin agregar hechos nuevos.
