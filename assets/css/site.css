@@ -202,6 +202,23 @@ a.mini-person:hover { color: var(--color-accent-strong); text-decoration: none; 
 a.tag { border-color: var(--color-accent-brand); color: var(--color-accent); }
 a.tag:hover { background: color-mix(in oklab, var(--color-accent) 14%, transparent); color: var(--color-accent-strong); text-decoration: none; }
 
+/* — guías por área — */
+.guide-num { font-size: var(--text-title); font-weight: 500; color: var(--color-accent); margin-bottom: calc(-1 * var(--space-sm)); }
+.points { border-bottom: var(--rule-hair) solid var(--color-rule); }
+.points > div { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-xs) var(--gap-columns); padding-block: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); }
+.points dt { font-size: var(--text-lg); font-weight: 500; line-height: 1.4; color: var(--color-ink); }
+.points dd { margin: 0; font-size: var(--text-md); line-height: 1.6; color: var(--color-ink-2); max-width: 60ch; }
+.guide-note { margin-top: var(--space-2xl); }
+.guide-nav { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: var(--space-md) var(--gap-columns); align-items: end; margin-top: var(--space-2xl); padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); }
+.guide-nav a { display: grid; gap: var(--space-2xs); font-size: var(--text-lg); color: var(--color-ink); }
+.guide-nav a:hover { color: var(--color-accent-strong); }
+.guide-nav .k { font-size: var(--text-sm); color: var(--color-muted); }
+.guide-nav .guide-prev { grid-column: 1; }
+.guide-nav .guide-all { grid-column: 2; font-size: var(--text-md); color: var(--color-accent); }
+.guide-nav .guide-next { grid-column: 3; text-align: right; }
+.guide-index .guide-n { display: inline-block; min-width: 2.5ch; margin-right: var(--space-md); color: var(--color-accent); font-size: var(--text-md); }
+.guide-cover-foot { margin-top: var(--space-2xl); }
+
 /* — perfil — */
 .profile { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-xl) var(--space-3xl); align-items: start; padding-block: var(--space-2xl) 0; }
 .profile-main { display: grid; gap: var(--space-lg); }
@@ -280,6 +297,9 @@ a.tag:hover { background: color-mix(in oklab, var(--color-accent) 14%, transpare
   .form { padding: var(--space-lg); }
   .form-row, .facts-list, .clause, .cv, .footer-grid, .byline { grid-template-columns: minmax(0, 1fr); }
   .timeline li { grid-template-columns: minmax(0, 1fr); }
+  .points > div { grid-template-columns: minmax(0, 1fr); }
+  .guide-nav { grid-template-columns: minmax(0, 1fr); }
+  .guide-nav .guide-prev, .guide-nav .guide-all, .guide-nav .guide-next { grid-column: auto; text-align: left; }
   .timeline .law { grid-column: auto; }
   .cv dt { padding-bottom: 0; }
   .cv dd { border-top: 0; padding-top: var(--space-xs); }
