@@ -70,3 +70,10 @@ Sitio estático (HTML, CSS y JavaScript sin dependencias). Se sube tal cual a cu
 - **Abogados asignados** a cada área: deducidos de los perfiles. Confirmar en especial Tributario, Bancario, Aduanero y Ambiental (Javier Wright Tanca) y Seguros (Jorge A. Wright Ycaza).
 - Cada guía se centra en el procedimiento principal de su área (pedido de Javier, 01-dic-2026): juicio ordinario, junta general, juicio ejecutivo, sucesión, terminación laboral, impugnación tributaria, oferta pública, cobro de seguro, terminación unilateral de contrato público, impugnación administrativa, importación y control posterior, regularización de predio rural, acción de protección, registro de marca, demanda por daños y nulidad canónica.
 - Perfiles: se reescribió el texto de presentación de los seis socios con los mismos datos de su trayectoria, sin agregar hechos nuevos.
+
+## Guía consolidada y Publicaciones (1 de diciembre de 2026)
+
+- Las 17 guías (incluida `arbitraje.html`) usan ahora el texto consolidado que entregó Javier ("Guía por áreas consolidada", citas verificadas en Lexis al 1 de diciembre de 2026). La lista de citas "por confirmar" de arriba queda reemplazada por ese texto. Arbitraje pasa a la misma plantilla: la lista interactiva se reemplaza por los seis puntos de la cláusula.
+- Nueva sección **Publicaciones** (`publicaciones.html`), enlazada en el menú principal y en el pie (columna Documentos).
+- Primer artículo: `nulidad-sentencia-falta-de-citacion.html`, "Sentencia en su contra sin haber sido citado: la nulidad del artículo 112 del COGEP", de Javier Wright Pérez y Nuria Pérez y Puig-Mir. La versión en inglés (atributos `data-en`) es traducción nuestra.
+- Para añadir un artículo: copiar la página del artículo, cambiar texto, JSON-LD (Article) y migas, y añadir una entrada `.clause` en `publicaciones.html` y una línea en `sitemap.xml`.
