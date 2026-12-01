@@ -288,3 +288,6 @@ a.tag:hover { background: color-mix(in oklab, var(--color-accent) 14%, transpare
   .site-header, .wa-fab, .form, .footer-col { display: none !important; }
   body { background: var(--color-portrait); color: var(--color-accent-ink); }
 }
+
+/* Guías por área: los puntos van como h3 dentro de la sección */
+.clause h3 { font-size: var(--text-title); max-width: 20ch; }
