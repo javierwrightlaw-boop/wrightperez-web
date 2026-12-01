@@ -50,7 +50,7 @@ Sitio estático (HTML, CSS y JavaScript sin dependencias). Se sube tal cual a cu
 
 - **Fotos de los socios:** los seis tienen retrato, confirmados por Javier.
 - **Tomás Wright Pérez:** no se publicaron su teléfono, su correo personal ni sus referencias; tampoco el nombre de AW Trust.
-- **Guías:** quedan por verificar en Lexis el Reglamento a la LAM (Arts. 13 y 14), la Ley de Mercado de Valores, el COESCCI, la LOGJCC, el Código del Trabajo y la Ley de Inquilinato.
+- **Guías:** todas las normas ecuatorianas citadas se verificaron en Lexis al 1 de diciembre de 2026. Quedan fuera de Lexis la Decisión 486 de la CAN y el Código de Derecho Canónico.
 - **"Respondemos el mismo día hábil":** confirmar que se puede cumplir.
 - **Aviso de privacidad:** es un borrador general. Revisarlo y ajustarlo.
 - **Dirección física:** si hay oficina abierta al público, agregarla mejora el posicionamiento local (Google Business Profile).
