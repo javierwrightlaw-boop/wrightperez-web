@@ -52,3 +52,11 @@ Sitio estático (HTML, CSS y JavaScript sin dependencias). Se sube tal cual a cu
 2. Comprobar que `https://www.wrightperez.com/` abre `index.html`.
 3. Registrar el sitio en Google Search Console y enviar `sitemap.xml`.
 4. (Opcional) Para recibir el formulario sin que el visitante abra su correo, conectarlo a un servicio como Formspree: poner su URL en `action` del `<form id="form-contacto">`, cambiar `enctype` y agregar el atributo `data-endpoint`.
+
+## Publicaciones
+
+- `publicaciones.html`: índice de artículos. Enlazado desde el menú de la portada y desde el pie de las páginas nuevas.
+- `caucion-casacion-articulo-271-cogep.html` y `nulidad-sentencia-falta-de-citacion.html`: versiones divulgativas de los capítulos de Javier Wright Pérez y Nuria Pérez y Puig-Mir (base: versiones Dykinson).
+- Estilos propios en `assets/css/publicaciones.css`, para no tocar `site.css`.
+- Para añadir un artículo: copiar una de las dos páginas, cambiar cabecera, datos estructurados y cuerpo, y agregarlo a `publicaciones.html` y a `sitemap.xml`.
+- Pendiente: el enlace "Publicaciones" en el menú y el pie de las páginas que ya existían (se deja para después de fusionar la guía por áreas y evitar conflictos).
