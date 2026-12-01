@@ -53,10 +53,28 @@ Sitio estático (HTML, CSS y JavaScript sin dependencias). Se sube tal cual a cu
 3. Registrar el sitio en Google Search Console y enviar `sitemap.xml`.
 4. (Opcional) Para recibir el formulario sin que el visitante abra su correo, conectarlo a un servicio como Formspree: poner su URL en `action` del `<form id="form-contacto">`, cambiar `enctype` y agregar el atributo `data-endpoint`.
 
-## Publicaciones
+## Guías por área (diciembre de 2026)
 
-- `publicaciones.html`: índice de artículos. Enlazado desde el menú de la portada y desde el pie de las páginas nuevas.
-- `caucion-casacion-articulo-271-cogep.html` y `nulidad-sentencia-falta-de-citacion.html`: versiones divulgativas de los capítulos de Javier Wright Pérez y Nuria Pérez y Puig-Mir (base: versiones Dykinson).
-- Estilos propios en `assets/css/publicaciones.css`, para no tocar `site.css`.
-- Para añadir un artículo: copiar una de las dos páginas, cambiar cabecera, datos estructurados y cuerpo, y agregarlo a `publicaciones.html` y a `sitemap.xml`.
-- Pendiente: el enlace "Publicaciones" en el menú y el pie de las páginas que ya existían (se deja para después de fusionar la guía por áreas y evitar conflictos).
+- Cada una de las 16 áreas restantes tiene su guía (`litigios.html`, `societario.html`, etc.), con el mismo formato que arbitraje: plazos con su artículo, puntos a revisar, consulta y abogados del área. La portada, los perfiles (etiquetas de área) y el sitemap enlazan a ellas.
+- La mayoría de las citas se cotejaron con el texto vigente de la ley (COGEP, Ley de Compañías, Código del Trabajo, Código Tributario, Código de Comercio, Libro II del COMF, COPCI, COA, LOGJCC, Constitución, LRTI y su Reglamento). Los Arts. 77 y 78 COGEP de la página de arbitraje quedan confirmados.
+- **Por confirmar** (no se pudieron cotejar con el texto de la ley):
+  - Litigios: Art. 2415 Código Civil (prescripción ejecutiva 5 años, ordinaria 10).
+  - Civil y comercial: Art. 1567 CC (mora por requerimiento judicial); Art. 1505 CC (condición resolutoria tácita); Art. 2415 CC (prescripción 5/10 años).
+  - Patrimonio familiar y fideicomisos: Art. 997 CC (apertura de la sucesión); Art. 18 Ley Notarial (posesión efectiva notarial); Mitad legitimaria, cuarta de mejoras y cuarta de libre disposición (Código Civil, Libro III); Fracción exenta USD 78.527 (2026): confirmar que se aplica por cada heredero.
+  - Laboral e inquilinato: Art. 30 Ley de Inquilinato (falta de pago de dos pensiones).
+  - Contratación pública: Arts. 94, 95, 98, 102 y 104 LOSNCP (tomados de la skill de constitucional-administrativo, no del texto de la ley).
+  - Ambiental y agrario: Arts. 6, 17 y 124 LOTRTA (tomados de la skill de tierras rurales); Código Orgánico del Ambiente: se cita sin artículo.
+  - Propiedad intelectual e industrial: Arts. 263, 360, 361, 365, 366, 378 y 547 COESCCI y Art. 146 Decisión 486 (tomados de la skill de propiedad intelectual).
+  - Responsabilidad civil: Arts. 2214, 2229, 2231, 2232 y 2235 CC.
+  - Derecho canónico: cc. 1630, 1672, 1676, 1679 y 1683-1687 CIC y Reglas de Mitis Iudex arts. 2-5; Divorcio notarial: requisitos (Ley Notarial).
+- **Abogados asignados** a cada área: deducidos de los perfiles. Confirmar en especial Tributario, Bancario, Aduanero y Ambiental (Javier Wright Tanca) y Seguros (Jorge A. Wright Ycaza).
+- Cada guía se centra en el procedimiento principal de su área (pedido de Javier, 01-dic-2026): juicio ordinario, junta general, juicio ejecutivo, sucesión, terminación laboral, impugnación tributaria, oferta pública, cobro de seguro, terminación unilateral de contrato público, impugnación administrativa, importación y control posterior, regularización de predio rural, acción de protección, registro de marca, demanda por daños y nulidad canónica.
+- Perfiles: se reescribió el texto de presentación de los seis socios con los mismos datos de su trayectoria, sin agregar hechos nuevos.
+
+## Guía consolidada y Publicaciones (1 de diciembre de 2026)
+
+- Las 17 guías (incluida `arbitraje.html`) usan ahora el texto consolidado que entregó Javier ("Guía por áreas consolidada", citas verificadas en Lexis al 1 de diciembre de 2026). La lista de citas "por confirmar" de arriba queda reemplazada por ese texto. Arbitraje pasa a la misma plantilla: la lista interactiva se reemplaza por los seis puntos de la cláusula.
+- Nueva sección **Publicaciones** (`publicaciones.html`), enlazada en el menú principal y en el pie (columna Documentos).
+- Primer artículo: `nulidad-sentencia-falta-de-citacion.html`, "Sentencia en su contra sin haber sido citado: la nulidad del artículo 112 del COGEP", de Javier Wright Pérez y Nuria Pérez y Puig-Mir. La versión en inglés (atributos `data-en`) es traducción nuestra.
+- Segundo artículo: `caucion-casacion-articulo-271-cogep.html`, "Caución en casación: cómo debería calcularse para suspender una sentencia", de los mismos autores. Los dos artículos omiten los datos que identifican el caso (corte, provincia, montos y fechas) porque el cliente no autorizó publicarlos.
+- Para añadir un artículo: copiar la página del artículo, cambiar texto, JSON-LD (Article) y migas, y añadir una entrada `.clause` en `publicaciones.html` y una línea en `sitemap.xml`.
